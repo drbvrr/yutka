@@ -10,7 +10,7 @@
 <link rel="preload" href="assets/Onest.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="assets/duck.webp" as="image">
 <link rel="stylesheet" href="style.css">
-<script src="site.js" defer></script>
+<script src="site.js?v=2" defer></script>
 </head>
 <body>
 <!-- Yandex.Metrika counter -->
@@ -27,6 +27,7 @@ ym(115762945,'init',{ssr:true,webvisor:false,clickmap:false,trackLinks:true,accu
 <!-- /Yandex.Metrika counter -->
 <svg width="0" height="0" class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
 <defs>
+<symbol id="donation-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21C9.5 18.9 1.5 13.3 1.5 7.6C1.5 2.2 8.6.1 12 5C15.4.1 22.5 2.2 22.5 7.6C22.5 13.3 14.5 18.9 12 21Z"/></symbol>
 <filter id="alpha" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncA type="linear" slope="3.1" intercept="-1.85"/></feComponentTransfer></filter>
 <symbol id="plane" viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 2.98c-1.6.1-9.2 3.4-18 7.24-1.83.8-1.91 1.55-.24 2.06l4.44 1.4c.88.27 1.5.18 2.34-.38l8.02-5.22c.69-.43 1.06-.18.51.37l-6.19 5.85c-1.14 1.04-1.07 1.73.08 2.5l5 3.36c1.7 1.15 2.46.54 2.78-1.37.69-4.1 1.74-10.18 2.2-13.66.2-1.5-.03-2.21-.94-2.15Z"/></symbol>
 <symbol id="spark" viewBox="0 0 64 72"><path d="M32 0C35 26 39 31 64 36C39 40 36 45 32 72C28 46 25 41 0 36C25 31 29 26 32 0Z" fill="currentColor"/></symbol>
@@ -72,15 +73,15 @@ ym(115762945,'init',{ssr:true,webvisor:false,clickmap:false,trackLinks:true,accu
 <h2>Как можно помочь</h2>
 <div class="choices" role="group" aria-label="Выберите способ помощи">
 <button type="button" data-way="knit" aria-pressed="true"><span class="motif needles" aria-hidden="true"></span>Вязать</button>
-<button type="button" data-way="sew" aria-pressed="false"><span class="motif pins" aria-hidden="true"></span>Шить</button>
+<button type="button" data-way="donate" aria-pressed="false"><span class="motif heart" aria-hidden="true"></span>Пожертвовать</button>
 <button type="button" data-way="car" aria-pressed="false"><span class="motif van" aria-hidden="true"></span>Доставлять</button>
-<button type="button" data-way="other" aria-pressed="false"><span class="motif heart" aria-hidden="true"></span>Помочь иначе</button>
+<button type="button" data-way="other" aria-pressed="false"><span class="motif star" aria-hidden="true"></span>Помочь иначе</button>
 </div>
 <div class="answer" aria-live="polite">
 <p id="info">Вяжите пледы, носки или шапки дома. В боте можно выбрать изделие и узнать, что понадобится. Если пока не умеете вязать, начните со встречи в мастерской.</p>
 <a id="choice" class="button" href="https://t.me/yutkabot?start=knit" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#plane"/></svg><span>Выбрать изделие в боте</span></a>
 </div>
-<a class="give-alt" href="#donate">Хочу помочь пожертвованием</a>
+
 </section>
 <section id="plaid">
 <div class="swatches" aria-hidden="true">
@@ -96,7 +97,7 @@ ym(115762945,'init',{ssr:true,webvisor:false,clickmap:false,trackLinks:true,accu
 <div class="trim" aria-hidden="true"></div>
 <section id="warmth" aria-labelledby="warmth-title">
 <h2 id="warmth-title">Кому дарим тепло</h2>
-<p class="warm-sub">Каждый год волонтёры «Уютки» создают около 2&nbsp;000 вещей. Вот кому они помогают.</p>
+<p class="warm-sub"><a href="https://lavkafond.ru/yutka/o-programme/" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:.2em">По отчётам «Уютки»</a>, волонтёры каждый год создают около 2&nbsp;000 вещей. Вот кому они помогают.</p>
 <div class="receivers">
 <svg class="connecting" viewBox="0 0 1200 240" preserveAspectRatio="none" aria-hidden="true">
 <path d="M75 143Q190 29 288 121C376 204 474 149 424 103C378 60 357 182 513 141S649 46 757 90C873 137 820 206 783 161C762 129 812 76 898 120S1019 225 1121 96"/>
@@ -105,14 +106,14 @@ ym(115762945,'init',{ssr:true,webvisor:false,clickmap:false,trackLinks:true,accu
 <figure><div class="wool mittens" aria-hidden="true"></div><figcaption><h3>Варежки</h3><p>Для людей без дома, которым особенно трудно в&nbsp;морозы.</p></figcaption></figure>
 <figure><div class="wool socks" aria-hidden="true"></div><figcaption><h3>Носочки</h3><p>Для малышей, родившихся раньше срока. Для них есть специальная схема.</p></figcaption></figure>
 </div>
-<a class="report" href="https://lavkafond.ru/yutka/o-programme/" target="_blank" rel="noopener">Посмотреть отчёты «Уютки»</a>
+
 </section>
 <section class="paper donate" id="donate" aria-labelledby="gift-title">
 <div class="gift-copy">
 <h2 id="gift-title">Поддержать<br>«Уютку»</h2>
 <p>Чтобы на&nbsp;первом занятии каждый мог взять в&nbsp;руки спицы и&nbsp;клубок, мы заранее готовим материалы. Ваше пожертвование помогает закупать пряжу, ткани и инструменты для&nbsp;бесплатных мастер-классов.</p>
 <a class="button" href="https://lavkafond.ru/campaign/pomoch-uyutke/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21C9.5 18.9 1.5 13.3 1.5 7.6C1.5 2.2 8.6.1 12 5C15.4.1 22.5 2.2 22.5 7.6C22.5 13.3 14.5 18.9 12 21Z"/></svg>Сделать пожертвование</a>
-<p class="fund-hint">Сумму вы выберете на сайте фонда «Лавка радостей».</p>
+
 </div>
 <div class="gift-art" aria-hidden="true">
 <svg viewBox="0 0 580 520" class="gift-string" preserveAspectRatio="none"><path d="M10 534C-1 408 201 431 152 300C109 185 4 269 52 308C127 370 320 158 490 142C564 135 536 56 493 101C441 155 533 213 630 193"/></svg>
@@ -133,7 +134,7 @@ ym(115762945,'init',{ssr:true,webvisor:false,clickmap:false,trackLinks:true,accu
 </div>
 </section>
 <section class="final paper">
-<svg class="endloop" viewBox="0 0 1280 370" preserveAspectRatio="none" aria-hidden="true"><path d="M-12 100C92 267 249 46 140 65C38 77 163 252 315 237 M1130 94 C1000 185 1024 298 1085 291 C1192 279 1237 159 1150 159C1073 159 1158 332 1292 286" fill="none" stroke="currentColor" stroke-width="8"/></svg>
+<svg class="endloop" viewBox="0 0 1280 370" preserveAspectRatio="none" aria-hidden="true"><path d="M-12 100C92 267 249 46 140 65C38 77 163 252 245 237 M1130 94 C1000 185 1024 298 1085 291 C1192 279 1237 159 1150 159C1073 159 1158 332 1292 286" fill="none" stroke="currentColor" stroke-width="8"/></svg>
 <span class="motif star" aria-hidden="true"></span><span class="motif heart" aria-hidden="true"></span>
 <h2>Давайте вместе!</h2><p>Выберите, чем хотите помочь. Уютный бот<br>подскажет, как сделать первый шаг.</p>
 <a class="button" href="https://t.me/yutkabot?start=help" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#plane"/></svg>Перейти в Telegram-бот</a>
