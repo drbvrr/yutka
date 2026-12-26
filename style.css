@@ -284,3 +284,16 @@ nav{gap:calc(2.4 * var(--u))}
  #warmth{padding-bottom:14.5vw}
  #faq{margin-block:14.5vw}
 }
+
+/* Heading typeface: YFF Zusker Condensed Bold, Alexander Kapusta / Your Font Fetish.
+   https://www.yourfontfetish.com/ */
+@font-face{
+ font-family:"YFF Zusker";
+ src:url("assets/YFFZuskerPERSONALUSE-CondBold.woff2") format("woff2");
+ font-weight:700;font-style:normal;font-display:swap;
+}
+h1,h2,.receivers h3{font-family:"YFF Zusker",Onest,Arial,sans-serif;font-weight:700;letter-spacing:0}
+h1,h2{line-height:1}
+h1{font-size:calc(10.2 * var(--u));margin-left:0}
+h1 .heart{width:.83em}
+@media(max-width:690px){h1{font-size:min(17vw,91px)}}
