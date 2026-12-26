@@ -307,3 +307,13 @@ h1 .heart{width:.83em}
 
 /* Give the compact hero heading more breathing room on phones. */
 @media(max-width:690px){.hero{padding-top:20vw}}
+
+/* Embroidered accents from the project team: swap existing small ornaments only. */
+:root{--stitched:url(assets/uyutka-stitched-icons.webp)}
+#headline .heart::before{background-image:var(--stitched);background-size:500% 100%;background-position:25% 0;filter:none;width:82%;left:8%;transform:rotate(8deg)}
+.hero-art .beams,.about-art .hello,#about aside svg,.gift-art .gift-rays{background-image:var(--stitched);background-size:500% 100%;background-repeat:no-repeat;aspect-ratio:1;height:auto}
+.hero-art .beams use,.about-art .hello use,#about aside svg use,.gift-art .gift-rays use{visibility:hidden}
+.hero-art .beams{background-position:100% 0;width:10%;transform:rotate(-8deg)}
+.about-art .hello{background-position:0 0;width:20%;transform:rotate(-8deg)}
+#about aside svg{background-position:75% 0;width:18%}
+.gift-art .gift-rays{background-position:50% 0;width:12%;transform:rotate(-4deg)}
