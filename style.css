@@ -317,3 +317,14 @@ h1 .heart{width:.83em}
 .about-art .hello{background-position:0 0;width:20%;transform:rotate(-8deg)}
 #about aside svg{background-position:75% 0;width:18%}
 .gift-art .gift-rays{background-position:50% 0;width:12%;transform:rotate(-4deg)}
+
+/* Final responsive layout polish */
+@media(min-width:691px){
+ .intro h1,.intro p{position:relative;top:-10px}
+}
+.gift-art .gift-rays{background-position:0 0;width:24%;height:auto;left:4%;top:13%;transform:rotate(-8deg)}
+@media(max-width:690px){
+ .hero{padding-top:16vw}
+ .gift-art .gift-rays{width:24%;left:3%;top:13%}
+ .swatches{transform:translateY(7vw)}
+}
