@@ -269,3 +269,18 @@ nav{gap:calc(2.4 * var(--u))}
  .gift-copy .button{font-size:clamp(15px,4.2vw,19px)}
  .give-alt{font-size:15px}
 }
+
+/* A little more space between sections */
+.trim{margin-block:calc(3.8 * var(--u))}
+#about{padding-bottom:calc(8.15 * var(--u))}
+#plaid{padding-top:calc(var(--gap) + 1.1 * var(--u));padding-bottom:calc(4.5 * var(--u))}
+#warmth{padding-bottom:calc(7.7 * var(--u))}
+#faq{margin-block:calc(var(--gap) + 1.1 * var(--u))}
+@media(max-width:800px){#about{padding-bottom:10.1%}}
+@media(max-width:690px){
+ .trim{margin-block:7vw}
+ #about{padding-bottom:17.5vw}
+ #plaid{margin-top:9.5vw;padding-top:0;padding-bottom:5.5vw}
+ #warmth{padding-bottom:14.5vw}
+ #faq{margin-block:14.5vw}
+}
