@@ -297,3 +297,10 @@ h1,h2{line-height:1}
 h1{font-size:calc(10.2 * var(--u));margin-left:0}
 h1 .heart{width:.83em}
 @media(max-width:690px){h1{font-size:min(17vw,91px)}}
+
+/* Tighten the display heading without letting the inline heart enlarge line boxes. */
+#headline{line-height:.72}
+#headline .heart{position:relative;height:0;aspect-ratio:auto;background:none;filter:none;vertical-align:baseline;transform:none}
+#headline .heart::before{content:"";position:absolute;left:0;bottom:-.08em;width:100%;aspect-ratio:1;background:url(assets/knits.webp) 0 0/300% 300% no-repeat;filter:url(#alpha);transform:rotate(13deg)}
+.choices button{font-family:"YFF Zusker",Onest,Arial,sans-serif;font-weight:700;letter-spacing:0}
+.receivers p{min-height:2.88em;text-wrap:pretty}
