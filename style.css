@@ -304,3 +304,6 @@ h1 .heart{width:.83em}
 #headline .heart::before{content:"";position:absolute;left:0;bottom:-.08em;width:100%;aspect-ratio:1;background:url(assets/knits.webp) 0 0/300% 300% no-repeat;filter:url(#alpha);transform:rotate(13deg)}
 .choices button{font-family:"YFF Zusker",Onest,Arial,sans-serif;font-weight:700;letter-spacing:0}
 .receivers p{min-height:2.88em;text-wrap:pretty}
+
+/* Give the compact hero heading more breathing room on phones. */
+@media(max-width:690px){.hero{padding-top:20vw}}
